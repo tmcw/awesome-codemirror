@@ -27,11 +27,13 @@ extensions related to it. Contribute one if you know of it!
 
 - [react-codemirror](https://github.com/uiwjs/react-codemirror) for React
 - [vue-codemirror](https://github.com/surmon-china/vue-codemirror) for Vue
+- [vue-codemirror6](https://github.com/logue/vue-codemirror6) for Vue 3.5+, also usable as a Web Component
 
 ## Themes
 
 - [dracula theme](https://www.npmjs.com/package/@uiw/codemirror-theme-dracula)
 - [github theme](https://www.npmjs.com/package/@uiw/codemirror-theme-github)
+- [@c60/codemirror-theme](https://github.com/logue/fullerene-codemirror): Carbon Design System based light/dark theme driven by `--cds-*` CSS variables
 
 ## Theme collections
 
